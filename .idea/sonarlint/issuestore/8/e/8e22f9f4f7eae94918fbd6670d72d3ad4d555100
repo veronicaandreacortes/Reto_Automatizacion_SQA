@@ -1,0 +1,12 @@
+
+Q
+java:S3740
+"/Provide the parametrized type for this generic.(‰Ç¾»ûÿÿÿÿ8ÔöÖ™›3
+n
+java:S1104"QMake fecha a static final constant or non-public and provide accessors if needed.(Á“¯8ÖöÖ™›3
+H
+java:S1444"+Make this "public static fecha" field final(Á“¯8ÖöÖ™›3
+D
+java:S3010""Remove this assignment of "fecha".(ÈüË¹ıÿÿÿÿ8àöÖ™›3
+f
+java:S1858"D"answeredBy" returns a string, there's no need to call "toString()".(í‚ƒÔÿÿÿÿÿ8áöÖ™›3
